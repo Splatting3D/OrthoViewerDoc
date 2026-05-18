@@ -12,7 +12,7 @@ Wenn Sie Drohnenkartierung, UAV-Orthomosaike, Luftbilder, Satellitenszenen, tile
 
 Das Video zeigt den OrthoViewer-Workflow: ein großes Raster öffnen, durch die Karte navigieren, Kontext hinzufügen und die Bilddaten für Review und Weitergabe nutzbar machen.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![OrthoViewer-Einführungsvideo ansehen](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 Direkter Link: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

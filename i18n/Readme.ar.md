@@ -12,7 +12,7 @@
 
 يعرض الفيديو سير العمل الأساسي في OrthoViewer: فتح ملف raster كبير، التنقل داخل الخريطة، إضافة سياق وتعليقات، وتحويل الصورة إلى مادة أسهل للمراجعة والمشاركة.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![شاهد فيديو التعريف بـ OrthoViewer](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 رابط الفيديو: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

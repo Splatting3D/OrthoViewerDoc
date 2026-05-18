@@ -12,7 +12,7 @@ Se lavori con rilievi drone, ortomosaici UAV, immagini aeree, scene satellitari,
 
 Il video mostra il flusso OrthoViewer: aprire un grande raster, navigare nella mappa, aggiungere contesto e trasformare l’immagine in materiale utile per revisione e condivisione.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![Guarda il video introduttivo di OrthoViewer](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 Link diretto: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

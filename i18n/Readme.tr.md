@@ -12,7 +12,7 @@ Drone haritalama çıktıları, UAV ortomozaikleri, hava görüntüleri, uydu sa
 
 Bu kısa video OrthoViewer iş akışını gösterir: büyük raster dosyayı açma, haritada gezinme, açıklama ekleme ve görüntüyü inceleme ya da paylaşım için kullanılabilir hale getirme.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![OrthoViewer tanıtım videosunu izleyin](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 Video bağlantısı: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

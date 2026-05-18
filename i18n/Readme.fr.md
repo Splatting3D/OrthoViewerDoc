@@ -12,7 +12,7 @@ Si vous travaillez avec des livrables de cartographie drone, des orthomosaïques
 
 La vidéo présente le workflow OrthoViewer : ouvrir un grand raster, naviguer dans la carte, ajouter du contexte et transformer l’image en support de revue ou de partage.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![Regarder la vidéo d’introduction OrthoViewer](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 Lien direct : [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

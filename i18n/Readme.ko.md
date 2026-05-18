@@ -12,7 +12,7 @@
 
 아래 영상은 대용량 래스터를 열고, 지도를 탐색하고, 주석을 추가하고, 검토와 공유에 적합한 결과로 만드는 과정을 보여줍니다.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![OrthoViewer 소개 영상 보기](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 영상 링크: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

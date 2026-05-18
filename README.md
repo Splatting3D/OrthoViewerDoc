@@ -12,7 +12,7 @@ If you work with drone mapping deliverables, UAV orthomosaics, aerial survey ima
 
 The short video below introduces the OrthoViewer workflow: open a large raster, move through the map, add useful context, and turn a geospatial image into something easier to review and share.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![Watch the OrthoViewer introduction video](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 Direct video link: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

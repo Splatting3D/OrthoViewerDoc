@@ -12,7 +12,7 @@ Se você trabalha com entregáveis de mapeamento por drone, ortomosaicos UAV, im
 
 O vídeo mostra o fluxo do OrthoViewer: abrir um raster grande, navegar pelo mapa, adicionar contexto e transformar a imagem em material útil para revisão e compartilhamento.
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![Assista ao vídeo de introdução do OrthoViewer](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 Link direto: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 

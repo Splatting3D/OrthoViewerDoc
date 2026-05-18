@@ -12,7 +12,7 @@
 
 下面的视频介绍了 OrthoViewer 的核心流程：打开大体量栅格影像、在地图中浏览、添加标注和说明，并把影像内容转化为更容易审阅和分享的成果。
 
-<iframe width="100%" height="420" src="https://www.youtube.com/embed/GVZg_SMNAHM" title="OrthoViewer introduction video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![观看 OrthoViewer 介绍视频](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
 视频链接：[https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
