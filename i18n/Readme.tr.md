@@ -1,98 +1,121 @@
 [English](../Readme.md) | [简体中文](Readme.zh-CN.md) | [日本語](Readme.ja.md) | [한국어](Readme.ko.md) | [Türkçe](Readme.tr.md) | [Deutsch](Readme.de.md) | [Русский](Readme.ru.md) | [Français](Readme.fr.md) | [Español](Readme.es.md) | [Italiano](Readme.it.md) | [العربية](Readme.ar.md) | [Português (Brasil)](Readme.pt-BR.md)
 
-# OrthoViewer: Ortofoto, DOM, Ortomozaik ve Raster Haritalar için Tarayıcı GeoTIFF Görüntüleyici
+# OrthoViewer: Ortofoto, Ortomozaik ve Raster Haritalar için Hızlı Tarayıcı GeoTIFF Görüntüleyici
 
-**OrthoViewer**, büyük jeo-uzamsal raster görüntüleri tarayıcıda açmak, incelemek, işaretlemek, ölçmek ve sunmak için tasarlanmış yerel öncelikli bir GeoTIFF görüntüleyicidir. Ağır bir masaüstü GIS uygulaması başlatmadan hızlı inceleme yapmanızı sağlar.
+**OrthoViewer**, büyük jeo-uzamsal raster görüntüleri açmak, incelemek, işaretlemek, ölçmek ve sunmak isteyenler için oluşturulmuş yerel öncelikli, tarayıcı tabanlı bir GeoTIFF görüntüleyicidir. Ağır bir masaüstü GIS paketi başlatmadan çalışabilirsiniz.
 
-Platform: [https://orthoviewer.splatting3d.com/](https://orthoviewer.splatting3d.com/)
+Platformu buradan açın: [https://orthoviewer.splatting3d.com/](https://orthoviewer.splatting3d.com/)
 
-Drone haritalama çıktıları, UAV ortomozaikleri, hava görüntüleri, uydu sahneleri, tiled GeoTIFF, BigTIFF veya yerel ortofoto arşivleriyle çalışıyorsanız OrthoViewer dosyayı makinenizde tutarak doğrudan tarayıcıda görüntülemenize yardımcı olur.
+Drone haritalama çıktıları, UAV ortomozaikleri, hava ölçüm görüntüleri, uydu sahneleri, tiled GeoTIFF dosyaları, BigTIFF rasterları veya yerel ortofoto arşivleriyle çalışıyorsanız OrthoViewer, dosyayı tarayıcıda doğrudan görüntülemenize, veriyi makinenizde tutmanıza ve incelemeden iletişime hızla geçmenize olanak tanır.
 
-## Tanıtım Videosu
+## Tanıtım Videosunu İzleyin
 
-Bu kısa video OrthoViewer iş akışını gösterir: büyük raster dosyayı açma, haritada gezinme, açıklama ekleme ve görüntüyü inceleme ya da paylaşım için kullanılabilir hale getirme.
+Aşağıdaki kısa video OrthoViewer iş akışını tanıtır: büyük bir raster açmak, haritada gezinmek, yararlı bağlam eklemek ve jeo-uzamsal bir görüntüyü incelemesi ve paylaşımı daha kolay hale getirmek.
 
 [![OrthoViewer tanıtım videosunu izleyin](https://img.youtube.com/vi/GVZg_SMNAHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
-Video bağlantısı: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
+Doğrudan video bağlantısı: [https://www.youtube.com/watch?v=GVZg_SMNAHM](https://www.youtube.com/watch?v=GVZg_SMNAHM)
 
-## Neden OrthoViewer
+## OrthoViewer Neden Var
 
-Birçok GIS aracı güçlüdür, ancak hızlı bir raster incelemesi için gereğinden ağır olabilir. OrthoViewer şu işleri kolaylaştırır:
+Birçok GIS iş akışı güçlüdür ama ağırdır. Bazen tam bir masaüstü GIS projesine, uzak bir tile sunucusuna veya uzun bir içe aktarma sürecine ihtiyacınız yoktur. Yalnızca şu sorulara yanıt vermek istersiniz:
 
-- Büyük GeoTIFF veya BigTIFF dosyalarını hızlı açmak.
-- DOM veya ortomozaik görüntülerde hizalama, eksik alan, bulanıklık ve kapsama kontrolü yapmak.
-- Nokta, çizgi ve poligon açıklamaları ekleyip mesafe veya alan ölçmek.
-- Açıklama sonuçlarını GeoJSON vektör dosyası olarak dışa aktarmak.
-- Ekip veya müşteri için kısa bir harita turu ya da tarayıcıda oluşturulan video üretmek.
+- Bu büyük GeoTIFF veya BigTIFF dosyasını hızlıca açabilir miyim?
+- Bu ortomozaik hizalı, eksiksiz ve görsel olarak temiz mi?
+- Bir nokta işaretleyip, çizgi çekip, alan çevirip sonucu GeoJSON olarak dışa aktarabilir miyim?
+- Müşteri, ekip arkadaşı veya paydaş için kısa bir rehberli harita turu veya tarayıcıda oluşturulan video yapabilir miyim?
+- Tam bir GIS projesi kurmadan bu incelemeyi hafif tutabilir miyim?
 
-OrthoViewer bir online GeoTIFF viewer, orthophoto viewer, DOM annotation and measurement tool, raster map viewer ve hafif Web GIS çalışma alanıdır.
+OrthoViewer bu pratik görüntüleme ve inceleme döngüsüne odaklanır. Yerel dosyalar için hızlı bir çevrimiçi GeoTIFF görüntüleyici, büyük raster çıktıları için ortofoto görüntüleyici, hızlı QA için raster harita görüntüleyici ve açıklama ile sunum için hafif bir Web GIS çalışma alanıdır.
 
-## Temel Özellikler
+## Temel Ürün Vaadi
 
-**Yerel öncelikli dosya işleme.** Tarayıcıdan yerel `.tif` veya `.tiff` dosyasını açarsınız. İş akışı, önce sunucuya yükleme gerektirmez.
+**Yerel öncelikli dosya işleme.** Tarayıcıdan yerel bir `.tif` veya `.tiff` dosyası açarsınız. Ürün, görüntülemeden önce yükleme gerektirmek yerine tarayıcı-yerel işleme etrafında kurulmuştur.
 
-**Büyük raster gezintisi.** Tile render, Worker tarafı GeoTIFF işleme, cache warming ve MapLibre pan/zoom ile büyük görüntüler harita gibi gezilebilir.
+**Büyük raster gezintisi.** Görüntüleyici tiled rendering, Worker tarafı GeoTIFF işleme, cache warming ve MapLibre pan/zoom kullanarak devasa görüntülerin masaüstü tarzı bir harita hissiyle keşfedilmesini sağlar.
 
-**Görüntülemeden çıktıya.** DOM üzerinde nokta, çizgi ve poligon açıklama ölçümü, GeoJSON vektör dışa aktarımı, rehberli harita turları ve yerel video dışa aktarımı desteklenir.
+**Görüntülemeden sonraki eylem.** OrthoViewer, DOM görüntüleri üzerinde nokta, çizgi ve poligon açıklama, pratik ölçüm araçları, GeoJSON vektör dışa aktarımı, rehberli harita turları ve yerel video dışa aktarımını vurgular.
 
-## Ana İşlevler
+## Ana Özellikler
 
-### Büyük GeoTIFF ve ortofoto dosyalarını tarayıcıda açma
+### Tarayıcıda Büyük GeoTIFF ve Ortofoto Dosyalarını Açma
 
-GeoTIFF dosyasını sürükleyip bırakın veya ana sayfadan yerel dosya seçin. OrthoViewer TIFF indeksini okur, kaynak seviye bilgilerini algılar ve rasterı harita çalışma alanına yerleştirir.
+Bir GeoTIFF dosyasını sürükleyip bırakın veya ana sayfadan yerel bir dosya seçin. OrthoViewer TIFF indeksini ayrıştırır, kaynak görüntü seviyelerini algılar ve rasterı harita tarzı bir çalışma alanına yerleştirir. İnceleme için tek dosya açabilir veya karşılaştırma moduna girmek için hizalı iki `.tif` / `.tiff` dosyası seçebilirsiniz.
 
-### Akıcı tiled raster gezintisi
+### Akıcı Tiled Raster Gezintisi
 
-Dosya açıldığında OrthoViewer onu etkileşimli raster harita olarak gösterir. Özel `geotiff://` tile protokolü, MapLibre render, görünen ekran öncelikli yükleme, arka plan cache warming ve tarayıcıda üretilen WebP tile kullanır.
+Dosya açıldıktan sonra OrthoViewer onu etkileşimli bir raster harita olarak sunar. Tanıdık bir harita arayüzünde pan, zoom yapabilir ve görüntüyü inceleyebilirsiniz. Altyapıda OrthoViewer özel `geotiff://` tile protokolü, MapLibre render, görünür viewport tile önceliği, arka plan cache warming ve tarayıcıda oluşturulan WebP raster tile kullanır.
 
-### DOM üzerinde nokta, çizgi ve poligon açıklama ölçümü
+### Hizalı İki GeoTIFF Karşılaştırması
 
-DOM, jeo-uzamsal üretimde genellikle **Digital Orthophoto Map** anlamına gelir. OrthoViewer DOM, ortofoto veya ortomozaik üzerinde doğrudan vektör geometri çizmenizi sağlar.
+Dosyalar uyumlu CRS ve transform metadata içerdiğinde OrthoViewer iki yerel GeoTIFF dosyasını aynı anda görsel karşılaştırma için açabilir. Karşılaştırma modu senkronize harita kameraları, sol/sağ veya üst/alt yan yana düzenler ve yatay veya dikey yönde sürüklenebilir swipe karşılaştırmasını destekler.
 
-- **Nokta açıklamaları**: hata, kontrol noktası, saha notu, inceleme hedefi.
-- **Çizgi açıklamaları**: yol, sınır, kesit, hat, erişim rotası, mesafe ölçümü.
-- **Poligon açıklamaları**: parsel, çalışma alanı, çatı bölgesi, tarla, alan ölçümü.
+Önce/sonra ölçümleri, tasarım-yapılmış kontrolleri, tekrarlanan drone uçuşları, mevsimsel görüntüler, inşaat ilerlemesi ve iki raster çıktısı arasında kalite incelemesi için kullanışlıdır. Swipe modunda tur keyframe'leri swipe konumunu da hatırlayabilir; böylece rehberli bir sunum oynatma sırasında aynı karşılaştırma durumunu gösterebilir.
 
-İş akışı hızlıdır: araç seçilir, DOM rasterı üzerinde tıklanır, etiket girilir ve çizime devam edilir. Açıklamalar gösterilebilir, gizlenebilir, ölçülebilir, silinebilir, düzenlenebilir ve dışa aktarılabilir.
+### Metadata, Genel Bakış ve Görüntü Görünümünü İnceleme
 
-### Vektör dosyası dışa aktarımı
+Çalışma alanında dosya boyutu, TIFF formatı, depolama düzeni, görüntü boyutları, tile boyutu, sıkıştırma, GeoKeys, model transform alanları, kaynak seviyeleri, NoData ve varsa ilgili belge etiketleri için bir GeoTIFF metadata iletişim kutusu bulunur. Küçük bir genel bakış haritası, gezinirken tam raster kapsamını ve mevcut viewport'u gösterebilir.
 
-Nokta, çizgi ve poligon sonuçları GeoJSON vektör dosyası olarak dışa aktarılabilir. Bu dosya GIS yazılımlarında, raporlarda, otomasyon akışlarında veya issue takip süreçlerinde kullanılabilir. Doğru konumlandırma için GeoTIFF içinde gerekli model dönüşümü ve koordinat referans bilgisi bulunmalıdır.
+Görsel inceleme için görüntü iyileştirme paneli kontrast, parlaklık, doygunluk ve keskinlik için ön ayarlar ve manuel kontroller sunar. Bu ayarlar tarayıcı tarafı görüntüleme yardımlarıdır; düşük kontrastlı ortofotolar, soluk saha görüntüleri veya yoğun raster ayrıntılarını orijinal dosyayı değiştirmeden incelemeye yardımcı olur.
 
-### Harita turu ve video dışa aktarımı
+### DOM Görüntüleri Üzerinde Nokta, Çizgi ve Poligon Alan Açıklama ve Ölçümü
 
-Harita turu düzenleyicisi, geçerli harita görünümünü keyframe olarak kaydetmenizi sağlar. Durakları adlandırabilir, süreleri ayarlayabilir, açıklama metni ve nokta/çizgi/poligon çağrıları ekleyebilir, 16:9 ya da 9:16 yön seçebilir, intro/outro markasını ayarlayabilir ve Tour JSON içe/dışa aktarabilirsiniz.
+OrthoViewer özel bir DOM açıklama ve ölçüm çalışma alanı içerir. DOM genellikle jeo-uzamsal üretim iş akışlarında **Digital Orthophoto Map** anlamına gelir: harita benzeri bir raster referans olarak kullanılabilen düzeltilmiş bir ortofoto veya ortomozaik.
 
-Tarayıcı seçilen kodlama ayarlarını desteklediğinde OrthoViewer tur karelerini yerel olarak render edip video dışa aktarabilir. Müşteri güncellemeleri, drone haritalama raporları, saha inceleme anlatımları ve sunum klipleri için uygundur.
+- **Nokta açıklamaları** konumlar, kusurlar, kontrol noktaları, saha notları veya inceleme hedefleri için.
+- **Çizgi açıklamaları** yollar, sınırlar, kesitler, hatlar, erişim rotaları ve mesafe kontrolleri için.
+- **Poligon açıklamaları** parseller, çalışma bölgeleri, çatı bölümleri, tarla alanları, kazı/dolgu bölgeleri veya ilgi alanları için.
+
+İş akışı saha incelemesi ve müşteriye yönelik QA için yeterince hızlıdır: nokta, çizgi veya poligon aracını seçin, DOM rasterı üzerinde tıklayın, sonucu etiketleyin ve çizmeye devam edin. Ölçümler gösterilebilir veya gizlenebilir; desteklenen veri kümeleri jeodezik veya kartezyen ölçüm modlarını kullanabilir.
+
+### GeoJSON Vektör Verisini İçe Aktarma, Bindirme ve Dışa Aktarma
+
+DOM, ortofoto veya ortomozaik üzerinde nokta, çizgi ve poligon açıklamaları çizdikten sonra sonucu GIS yazılımı, raporlar, otomasyon hatları veya issue takibi için GeoJSON vektör dosyası olarak dışa aktarabilirsiniz. Bağımsız açıklama çalışma alanı GeoJSON özelliklerini içe aktarabilir, raster gerekli jeoreferans metadata içerdiğinde bunları haritaya yerleştirebilir, açıklamaları geometri türüne göre gruplayabilir, etiketleri ve ölçümleri gösterebilir ve güncellenmiş seti yeniden dışa aktarabilir.
+
+Harita turu düzenleyicisi proje sınırları, bilinen özellikler, planlanan çalışma alanları veya issue katmanları için GeoJSON overlay içe aktarmayı da destekler. İçe aktarılan overlay özellikleri tur düzenleme sırasında gösterilebilir ve tur açıklama GeoJSON dışa aktarımında isteğe bağlı olarak dahil edilebilir. GeoJSON yerleştirme ve dışa aktarım, GeoTIFF'in gerekli model transform ve koordinat referans bilgilerini içermesine bağlıdır.
+
+### Rehberli Harita Turları Oluşturma ve Video Dışa Aktarma
+
+OrthoViewer, bir GeoTIFF boyunca kaydedilmiş harita görünümleri için bir harita turu düzenleyicisi içerir. Keyframe ekleyin, durakları yeniden adlandırın, zamanlamayı ayarlayın, açıklama metni ekleyin, nokta/çizgi/poligon callout geometrisi seçin, açıklama metin kutularını yeniden boyutlandırın, yatay 16:9 veya dikey 9:16 seçin, intro/outro markasını yapılandırın, oynatmayı önizleyin ve tur JSON dışa aktarın.
+
+Düzenleyici onboarding walkthrough, tur JSON içe/dışa aktarma, yeniden sıralanabilir keyframe rayı, video dışa aktarımı için yapılandırılabilir çözünürlük ve kare hızı ön ayarları ve iki raster açıkken karşılaştırma farkındalığı kontrolleri içerir. Karşılaştırma iş akışlarında birincil ve ikincil haritalar aynı nokta, çizgi veya poligon geometrisini paylaşırken bağımsız açıklama metnine sahip olabilir.
+
+Tarayıcı seçilen video kodlama ayarlarını desteklediğinde OrthoViewer tur karelerini yerel olarak render edebilir ve rehberli harita dizisinden video dışa aktarabilir. Müşteri güncellemeleri, drone haritalama ilerleme raporları, saha inceleme açıklamaları ve jeo-uzamsal raster görüntülerden sunum klipleri için kullanışlıdır.
+
+### Yerelleştirilmiş Arayüz
+
+Platformda dil seçici ve İngilizce, Basitleştirilmiş Çince, Japonca, Korece, Türkçe, Almanca, Rusça, Fransızca, İspanyolca, İtalyanca, Arapça ve Brezilya Portekizcesi için yerelleştirilmiş arayüz metinleri bulunur. Seçilen dilden bağımsız olarak görüntüleyici tarayıcı-yerel kalır.
 
 ## Tipik İş Akışları
 
-1. **Hızlı GeoTIFF inceleme**: tiled GeoTIFF veya BigTIFF açın, pan/zoom yapın, gerekirse annotation veya tour panelini açın.
-2. **DOM / ortomozaik QA**: dikiş, eksik alan, bulanıklık, sınır, çatı, tarla ve kapsama kontrolü yapın; nokta/çizgi/poligon ekleyip GeoJSON dışa aktarın.
-3. **GeoJSON overlay karşılaştırması**: proje sınırlarını veya bilinen objeleri içe aktarın, rasterla karşılaştırın ve yeni açıklamaları dışa aktarın.
-4. **Müşteri dostu tur videosu**: keyframe, açıklama ve geometri ekleyin, oynatmayı kontrol edin, destekleniyorsa video dışa aktarın.
+1. **Hızlı GeoTIFF inceleme:** tiled GeoTIFF veya BigTIFF açın, pan/zoom yapın, metadata ve genel bakış panellerini kullanın, görüntü iyileştirmesini ayarlayın, paylaşılabilir çıktı gerektiğinde açıklama veya tur araçlarını açın.
+2. **İki raster karşılaştırması:** hizalı iki GeoTIFF açın, swipe ve yan yana görünümler arasında geçiş yapın, sol/sağ veya üst/alt düzenleri karşılaştırın ve karşılaştırma durumlarını harita turu keyframe'lerinde yakalayın.
+3. **DOM / ortomozaik QA:** dikişleri, boşlukları, bulanıklığı, kenarları, çatı ayrıntılarını, tarla alanlarını veya ölçüm kapsamını kontrol edin; nokta, çizgi veya poligon açıklamaları ekleyin; jeodezik veya kartezyen ölçümleri gösterin; GeoJSON dışa aktarın.
+4. **GeoJSON overlay karşılaştırması:** proje sınırlarını veya bilinen özellikleri içe aktarın, rasterla karşılaştırın ve yeni açıklamalar veya tur açıklama verilerini dışa aktarın.
+5. **Müşteri dostu harita turu ve video:** keyframe kaydedin, açıklayıcı açıklama metni ve geometri ekleyin, oynatmayı önizleyin ve tarayıcınız seçilen ayarları destekliyorsa video dışa aktarın.
 
 ## Desteklenen Raster Kavramları
 
-OrthoViewer yerel tiled GeoTIFF iş akışları için tasarlanmıştır: Classic TIFF ve BigTIFF indeksleme, IFD/subIFD seviye algılama, tiled TIFF block erişimi, mevcut pyramid seviyelerini seçme, Worker tarafı parse/decode, tarayıcı cache yönetimi ve tarayıcının desteklediği TIFF sıkıştırma türleri.
+OrthoViewer yerel tiled GeoTIFF iş akışları için oluşturulmuştur; Classic TIFF ve BigTIFF indeksleme, IFD ve subIFD seviye keşfi, tiled TIFF block erişimi, mevcut TIFF piramit seviyelerinden genel bakış seçimi, Worker tabanlı ayrıştırma ve kod çözme, tarayıcı cache yönetimi ve tarayıcı desteğinin izin verdiği yaygın TIFF sıkıştırma türlerini içerir.
 
-Önemli not: OrthoViewer şu anda **tiled GeoTIFF** hedefler. Stripped TIFF desteklenmez; açmadan önce tiled GeoTIFF'e dönüştürülmelidir.
+Önemli uyumluluk notu: OrthoViewer **tiled GeoTIFF** dosyalarını hedefler. Stripped TIFF depolaması mevcut görüntüleyicide desteklenmez; açmadan önce tiled GeoTIFF'e dönüştürülmelidir.
 
-## Dokümantasyon, Geri Bildirim ve İstekler
+İki dosya karşılaştırması ayrıca ikincil rasterı birincil harita alanına yerleştirebilecek jeoreferans metadata gerektirir. Eksik CRS, desteklenmeyen CRS, eksik transform metadata veya uyuşmayan koordinat referans sistemine sahip dosyalar mevcut tarayıcı görüntüleyicide karşılaştırılamaz.
 
-Bu depo OrthoViewer platformu için dokümantasyon, ürün geri bildirimi ve gereksinim toplama alanıdır. Sorun, iyileştirme isteği, belirli GeoTIFF veya DOM üretim senaryosu, annotation measurement, GeoJSON ya da video tour önerileri için issue açabilirsiniz.
+## Dokümantasyon, Geri Bildirim ve Özellik İstekleri
 
-Public repository: [https://github.com/Splatting3D/OrthoViewerDoc](https://github.com/Splatting3D/OrthoViewerDoc)
+Bu depo OrthoViewer platformu için dokümantasyon, ürün geri bildirimi ve gereksinim toplama alanı olarak kullanılır. Bir sorun bulursanız, iş akışı iyileştirmesi önermek isterseniz, belirli bir GeoTIFF veya DOM üretim senaryosu için destek gerekiyorsa veya daha iyi bir açıklama, ölçüm, GeoJSON veya video tur deneyimi fikriniz varsa issue açabilirsiniz.
 
-Yararlı issue raporları tarayıcı ve işletim sistemi, raster türü, tamamlamak istediğiniz iş akışı, paylaşılabilir ekran görüntüsü veya örnek dosya ve beklenen annotation measurement, vector export, tour editing veya video export davranışını içerir.
+Genel depo: [https://github.com/Splatting3D/OrthoViewerDoc](https://github.com/Splatting3D/OrthoViewerDoc)
+
+Yararlı issue raporları tarayıcı ve işletim sistemi, ilgili raster türü, tamamlamaya çalıştığınız iş akışı, paylaşılabilir ekran görüntüleri veya örnek dosyalar ve açıklama ölçümü, vektör dışa aktarımı, tur düzenleme veya video dışa aktarımı için beklenen davranışı içerir.
 
 ## Deneyin
 
 [https://orthoviewer.splatting3d.com/](https://orthoviewer.splatting3d.com/)
 
-Bir tiled GeoTIFF, BigTIFF, ortofoto veya ortomozaik dosyası getirip doğrudan tarayıcıda keşfedin.
+Bir tiled GeoTIFF, BigTIFF, ortofoto veya ortomozaik dosyası getirip doğrudan tarayıcınızda keşfedin.
 
 ## Anahtar kelimeler
 
-GeoTIFF görüntüleyici, çevrimiçi GeoTIFF görüntüleyici, tarayıcı GeoTIFF görüntüleyici, TIF görüntüleyici, ortofoto görüntüleyici, ortomozaik görüntüleyici, DOM görüntüleyici, DOM açıklama, DOM ölçüm, jeo-uzamsal raster görüntüleyici, raster harita görüntüleyici, drone haritalama QA, UAV ortofoto inceleme, nokta açıklama, çizgi açıklama, poligon açıklama, mesafe ölçümü, alan ölçümü, GeoJSON vektör dışa aktarımı, Web GIS açıklama, rehberli harita turu, tarayıcı video dışa aktarımı, yerel öncelikli GIS.
+GeoTIFF görüntüleyici, çevrimiçi GeoTIFF görüntüleyici, tarayıcı GeoTIFF görüntüleyici, TIF görüntüleyici, ortofoto görüntüleyici, ortomozaik görüntüleyici, DOM görüntüleyici, DOM açıklama, DOM ölçüm, jeo-uzamsal raster görüntüleyici, raster harita görüntüleyici, drone haritalama QA, UAV ortofoto inceleme, GeoTIFF karşılaştırma, ortomozaik karşılaştırma, swipe karşılaştırma, yan yana raster karşılaştırma, görüntü iyileştirme, GeoTIFF metadata, genel bakış haritası, nokta açıklama, çizgi açıklama, poligon açıklama, mesafe ölçümü, alan ölçümü, jeodezik ölçüm, kartezyen ölçüm, GeoJSON içe aktarma, GeoJSON overlay, GeoJSON vektör dışa aktarımı, Web GIS açıklama, rehberli harita turu, tarayıcı video dışa aktarımı, yerel öncelikli GIS.

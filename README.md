@@ -40,11 +40,23 @@ OrthoViewer focuses on that practical viewing and review loop. It is a fast onli
 
 ### Open Large GeoTIFF and Orthophoto Files in the Browser
 
-Drag and drop a GeoTIFF or choose a local file from the homepage. OrthoViewer parses the TIFF index, detects source image levels, and mounts the raster into a map-style workbench.
+Drag and drop a GeoTIFF or choose a local file from the homepage. OrthoViewer parses the TIFF index, detects source image levels, and mounts the raster into a map-style workbench. You can open one file for inspection or select two aligned `.tif` / `.tiff` files to enter comparison mode.
 
 ### Smooth Tiled Raster Navigation
 
 After a file opens, OrthoViewer presents it as an interactive raster map. You can pan, zoom, and inspect the image in a familiar map interface. Under the hood, OrthoViewer uses a custom `geotiff://` tile protocol with MapLibre rendering, visible-viewport tile priority, background cache warming, and browser-side generated WebP raster tiles.
+
+### Compare Two Aligned GeoTIFFs
+
+OrthoViewer can open two local GeoTIFF files at the same time for visual comparison when the files include compatible CRS and transform metadata. Comparison mode supports synchronized map cameras, left/right or top/bottom side-by-side layouts, and draggable swipe comparison in horizontal or vertical directions.
+
+This is useful for before/after surveys, design-vs-built checks, repeated drone flights, seasonal imagery, construction progress, and quality review between two raster deliverables. In swipe mode, tour keyframes can also remember the swipe position so a guided presentation can show the same comparison state during playback.
+
+### Inspect Metadata, Overview, and Image Appearance
+
+The workbench includes a GeoTIFF metadata dialog for file size, TIFF format, storage layout, image dimensions, tile size, compression, GeoKeys, model transform fields, source levels, NoData, and related document tags where available. A small overview map can show the full raster extent and current viewport while you navigate.
+
+For visual inspection, the image enhancement panel provides presets and manual controls for contrast, brightness, saturation, and sharpness. These adjustments are browser-side viewing aids; they help review low-contrast orthophotos, washed-out site imagery, or dense raster detail without changing the original file.
 
 ### Annotate and Measure Points, Lines, and Polygon Areas on DOM Imagery
 
@@ -56,28 +68,39 @@ OrthoViewer includes a dedicated DOM annotation and measurement workspace. DOM u
 
 The workflow is designed to be fast enough for field review and client-facing QA: choose a point, line, or polygon tool, click on the DOM raster, label the result, and keep drawing. Measurements can be shown or hidden, and supported datasets can use geodesic or cartesian measurement modes.
 
-### Export Annotation Results as Vector Files
+### Import, Overlay, and Export GeoJSON Vector Data
 
-After drawing point, line, and polygon annotations on a DOM, orthophoto, or orthomosaic, you can export the result as a GeoJSON vector file for GIS software, reports, automation pipelines, or issue tracking. GeoJSON placement and export depend on the GeoTIFF containing the required model transform and coordinate reference information.
+After drawing point, line, and polygon annotations on a DOM, orthophoto, or orthomosaic, you can export the result as a GeoJSON vector file for GIS software, reports, automation pipelines, or issue tracking. The standalone annotation workspace can also import GeoJSON features, place them on the map when the raster contains the required georeference metadata, group annotations by geometry type, show labels and measurements, and re-export the updated set.
+
+The map tour editor also supports GeoJSON overlay import for project boundaries, known features, planned work areas, or issue layers. Imported overlay features can be shown during tour editing and optionally included when exporting tour annotation GeoJSON. GeoJSON placement and export depend on the GeoTIFF containing the required model transform and coordinate reference information.
 
 ### Build Guided Map Tours and Export Videos
 
-OrthoViewer includes a map tour editor for saved map views through a GeoTIFF. Add keyframes, rename stops, adjust timing, add annotation text, pick point/line/polygon callout geometry, choose landscape 16:9 or portrait 9:16, configure intro/outro branding, preview playback, and export tour JSON.
+OrthoViewer includes a map tour editor for saved map views through a GeoTIFF. Add keyframes, rename stops, adjust timing, add annotation text, pick point/line/polygon callout geometry, resize annotation text boxes, choose landscape 16:9 or portrait 9:16, configure intro/outro branding, preview playback, and export tour JSON.
+
+The editor includes an onboarding walkthrough, import/export for tour JSON, a reorderable keyframe rail, configurable resolution and frame-rate presets for video export, and comparison-aware controls when two rasters are open. In comparison workflows, primary and secondary maps can have independent annotation text while sharing the same point, line, or polygon geometry.
 
 When the browser supports the selected video encoding settings, OrthoViewer can render tour frames locally and export a video from the guided map sequence. This is useful for client updates, drone mapping progress reports, site inspection explainers, and presentation clips from geospatial raster imagery.
 
+### Localized Interface
+
+The platform includes a language selector and localized interface strings for English, Simplified Chinese, Japanese, Korean, Turkish, German, Russian, French, Spanish, Italian, Arabic, and Brazilian Portuguese. The viewer remains browser-local regardless of the selected language.
+
 ## Typical Workflows
 
-1. **Quick GeoTIFF review:** open a tiled GeoTIFF or BigTIFF, pan and zoom, use the overview panel, then open annotation or tour tools when you need shareable output.
-2. **DOM / orthomosaic QA:** check seams, gaps, blurred areas, edges, roof details, crop plots, or survey coverage; add point, line, or polygon annotations; show measurements; export GeoJSON.
-3. **GeoJSON overlay comparison:** import project boundaries or known features, compare them with the raster, and export new annotations or tour annotation data.
-4. **Client-friendly map tour and video:** save keyframes, add explanatory annotation text and geometry, preview playback, and export a video if your browser supports the selected settings.
+1. **Quick GeoTIFF review:** open a tiled GeoTIFF or BigTIFF, pan and zoom, use metadata and overview panels, adjust image enhancement, then open annotation or tour tools when you need shareable output.
+2. **Two-raster comparison:** open two aligned GeoTIFFs, switch between swipe and side-by-side views, compare left/right or top/bottom layouts, and capture comparison states in map tour keyframes.
+3. **DOM / orthomosaic QA:** check seams, gaps, blurred areas, edges, roof details, crop plots, or survey coverage; add point, line, or polygon annotations; show geodesic or cartesian measurements; export GeoJSON.
+4. **GeoJSON overlay comparison:** import project boundaries or known features, compare them with the raster, and export new annotations or tour annotation data.
+5. **Client-friendly map tour and video:** save keyframes, add explanatory annotation text and geometry, preview playback, and export a video if your browser supports the selected settings.
 
 ## Supported Raster Concepts
 
 OrthoViewer is built for local tiled GeoTIFF workflows, including Classic TIFF and BigTIFF indexing, IFD and subIFD level discovery, tiled TIFF block access, overview selection from existing TIFF pyramid levels, worker-based parsing and decoding, browser cache management, and common TIFF compression types where browser support allows.
 
 Important compatibility note: OrthoViewer targets **tiled GeoTIFF** files. Stripped TIFF storage is not supported in the current viewer, so stripped TIFFs should be converted to tiled GeoTIFF before opening.
+
+Two-file comparison additionally requires georeference metadata that can place the secondary raster in the primary map space. Files with missing CRS, unsupported CRS, missing transform metadata, or mismatched coordinate reference systems cannot be compared in the current browser viewer.
 
 ## Documentation, Feedback, and Feature Requests
 
@@ -95,4 +118,4 @@ Bring a tiled GeoTIFF, BigTIFF, orthophoto, or orthomosaic file and explore it d
 
 ## Key words
 
-GeoTIFF viewer, online GeoTIFF viewer, browser GeoTIFF viewer, TIF viewer, orthophoto viewer, orthomosaic viewer, DOM viewer, DOM annotation, DOM measurement, geospatial raster viewer, raster map viewer, drone mapping QA, UAV orthophoto inspection, point annotation, line annotation, polygon annotation, distance measurement, area measurement, GeoJSON vector export, web GIS annotation, guided map tour, browser video export, local-first GIS.
+GeoTIFF viewer, online GeoTIFF viewer, browser GeoTIFF viewer, TIF viewer, orthophoto viewer, orthomosaic viewer, DOM viewer, DOM annotation, DOM measurement, geospatial raster viewer, raster map viewer, drone mapping QA, UAV orthophoto inspection, GeoTIFF comparison, orthomosaic comparison, swipe comparison, side-by-side raster comparison, image enhancement, GeoTIFF metadata, overview map, point annotation, line annotation, polygon annotation, distance measurement, area measurement, geodesic measurement, cartesian measurement, GeoJSON import, GeoJSON overlay, GeoJSON vector export, web GIS annotation, guided map tour, browser video export, local-first GIS.
